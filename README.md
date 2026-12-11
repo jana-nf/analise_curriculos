@@ -12,6 +12,8 @@
 Laboratório interativo desenvolvido em **Marimo** para auditar vieses estruturais e estilísticos em pipelines de triagem automatizada de currículos,
 analisando **2.484 currículos** distribuídos em **24 categorias profissionais**.
 
+[![Open in molab](https://molab.marimo.io/molab-shield.svg)](https://molab.marimo.io/notebooks/nb_BgkazVMZCXms5D2UqSVwgM)
+
 ---
 
 ## Base de Dados
